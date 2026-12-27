@@ -62,3 +62,4 @@ Set your notification rules on day one. Mute everything except direct mentions a
 Microsoft Teams is a trademark of Microsoft Corporation. Microsoft Teams Essentials 2026 is a Microsoft product, and this page is an independent write-up. Feature availability can differ by subscription and version.
 
 <!-- m:d0e88a3b2c -->
+
